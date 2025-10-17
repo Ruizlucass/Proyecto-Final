@@ -9,7 +9,7 @@ namespace WinFormsApp8
 
         private void AgregarBtn_Click(object sender, EventArgs e)
         {
-
+            string num1;
         }
     }
 }
